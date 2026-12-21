@@ -1,0 +1,21 @@
+{
+  "name": "pdf-bates-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency legal discovery CLI to audit Bates numbering sequences, gaps, duplicates, and PDF metadata leaks prior to opposing-counsel production.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/bates-numbering-pdf",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/pdf-bates-audit.git"
+  },
+  "bin": {
+    "pdf-bates-audit": "./bin/pdf-bates-audit.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
